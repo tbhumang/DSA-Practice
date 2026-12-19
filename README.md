@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | [0922-sort-array-by-parity-ii](https://github.com/tbhumang/DSA-Practice/tree/master/0922-sort-array-by-parity-ii) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/tbhumang/DSA-Practice/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1140-stone-game-ii](https://github.com/tbhumang/DSA-Arrays/tree/master/1140-stone-game-ii) |
+| [1146-snapshot-array](https://github.com/tbhumang/DSA-Practice/tree/master/1146-snapshot-array) |
 | [1202-smallest-string-with-swaps](https://github.com/tbhumang/DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1260-shift-2d-grid](https://github.com/tbhumang/DSA-Arrays/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/tbhumang/DSA-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -534,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | [0770-basic-calculator-iv](https://github.com/tbhumang/DSA-Practice/tree/master/0770-basic-calculator-iv) |
 | [0771-jewels-and-stones](https://github.com/tbhumang/DSA-Practice/tree/master/0771-jewels-and-stones) |
 | [1096-brace-expansion-ii](https://github.com/tbhumang/DSA-Practice/tree/master/1096-brace-expansion-ii) |
+| [1146-snapshot-array](https://github.com/tbhumang/DSA-Practice/tree/master/1146-snapshot-array) |
 | [1202-smallest-string-with-swaps](https://github.com/tbhumang/DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/tbhumang/DSA-Arrays/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/tbhumang/DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -877,6 +879,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | [0532-k-diff-pairs-in-an-array](https://github.com/tbhumang/DSA-Practice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0538-convert-bst-to-greater-tree](https://github.com/tbhumang/DSA-Practice/tree/master/0538-convert-bst-to-greater-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/tbhumang/DSA-Practice/tree/master/0669-trim-a-binary-search-tree) |
+| [1146-snapshot-array](https://github.com/tbhumang/DSA-Practice/tree/master/1146-snapshot-array) |
 | [1201-ugly-number-iii](https://github.com/tbhumang/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tbhumang/DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/tbhumang/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -1110,6 +1113,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | [0641-design-circular-deque](https://github.com/tbhumang/DSA-Practice/tree/master/0641-design-circular-deque) |
 | [0676-implement-magic-dictionary](https://github.com/tbhumang/DSA-Practice/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/tbhumang/DSA-Practice/tree/master/0677-map-sum-pairs) |
+| [1146-snapshot-array](https://github.com/tbhumang/DSA-Practice/tree/master/1146-snapshot-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/tbhumang/DSA-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/tbhumang/DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
@@ -1576,4 +1580,8 @@ A collection of LeetCode questions to ace the coding interview!!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/tbhumang/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Persistent Data Structure
+|  |
+| ------- |
+| [1146-snapshot-array](https://github.com/tbhumang/DSA-Practice/tree/master/1146-snapshot-array) |
 <!---LeetCode Topics End-->
