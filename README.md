@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | [1267-count-servers-that-communicate](https://github.com/tbhumang/DSA-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1288-remove-covered-intervals](https://github.com/tbhumang/LeetCode-Practice/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/tbhumang/DSA-Arrays/tree/master/1331-rank-transform-of-an-array) |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
 | [1352-product-of-the-last-k-numbers](https://github.com/tbhumang/DSA-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/tbhumang/DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tbhumang/DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | [0678-valid-parenthesis-string](https://github.com/tbhumang/DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/tbhumang/DSA-Practice/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [1140-stone-game-ii](https://github.com/tbhumang/DSA-Arrays/tree/master/1140-stone-game-ii) |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
 | [1406-stone-game-iii](https://github.com/tbhumang/DSA-Arrays/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/tbhumang/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tbhumang/DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -741,6 +743,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | [0638-shopping-offers](https://github.com/tbhumang/DSA-Practice/tree/master/0638-shopping-offers) |
 | [0645-set-mismatch](https://github.com/tbhumang/DSA-Practice/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/tbhumang/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
 | [1386-cinema-seat-allocation](https://github.com/tbhumang/DSA-Practice/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/tbhumang/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/tbhumang/DSA-Practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -1172,6 +1175,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | [0835-image-overlap](https://github.com/tbhumang/DSA-Practice/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/tbhumang/DSA-Arrays/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/tbhumang/DSA-Practice/tree/master/1267-count-servers-that-communicate) |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
 | [1992-find-all-groups-of-farmland](https://github.com/tbhumang/DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/tbhumang/DSA-Practice/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/tbhumang/DSA-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -1496,6 +1500,7 @@ A collection of LeetCode questions to ace the coding interview!!
 | ------- |
 | [0464-can-i-win](https://github.com/tbhumang/DSA-Practice/tree/master/0464-can-i-win) |
 | [0638-shopping-offers](https://github.com/tbhumang/DSA-Practice/tree/master/0638-shopping-offers) |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -1590,4 +1595,44 @@ A collection of LeetCode questions to ace the coding interview!!
 |  |
 | ------- |
 | [1146-snapshot-array](https://github.com/tbhumang/DSA-Practice/tree/master/1146-snapshot-array) |
+## Maximum Flow
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## Maximum Matching
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## Bipartite Graph
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## Edmonds–Karp Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## MPM Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## Push-Relabel Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## Minimum Cut
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## Matching (Graph)
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## Flow Network
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
+## Dinic's Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/tbhumang/DSA-Practice/tree/master/1349-maximum-students-taking-exam) |
 <!---LeetCode Topics End-->
